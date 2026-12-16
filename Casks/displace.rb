@@ -1,6 +1,6 @@
 cask "displace" do
-  version "1.0.0"
-  sha256 "6a2d5570491358e714a596fff1b5adbdf3bd4b5ce1a4f16c6f1c666940945728"
+  version "1.0.1"
+  sha256 "b37c5e4750c295175d3c727266ce4857a67c66737223e6e5d7883c58c71dda50"
 
   url "https://github.com/manoeltelesps/displace/releases/download/v#{version}/Displace.zip"
   name "Displace"
