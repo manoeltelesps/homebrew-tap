@@ -7,7 +7,7 @@ cask "displace" do
   desc "Arrange your MacBook next to an external display in one click"
   homepage "https://github.com/manoeltelesps/displace"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Displace.app"
 
