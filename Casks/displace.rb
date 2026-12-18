@@ -12,8 +12,8 @@ cask "displace" do
   app "Displace.app"
 
   # Not notarized yet: remove the quarantine flag so macOS opens it
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Displace.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Displace.app"]
   end
 
   uninstall quit: "com.manoeltelesps.displace"
